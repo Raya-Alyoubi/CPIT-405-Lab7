@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unsplash Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Unsplash API</h1>
+
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search images...">
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div class="fetch-options">
+      <button id="xhrBtn" class="method-btn active">Search using XHR</button>
+      <button id="fetchBtn" class="method-btn">Search using Fetch with Promises</button>
+      <button id="asyncBtn" class="method-btn">Search using Fetch with Async/Await</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="imageContainer"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

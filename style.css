@@ -1,0 +1,150 @@
+/* Global Layout */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background-color: #e6f3ff;
+  color: #333;
+}
+
+/* Header Bar */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #7099be;
+  color: white;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Title */
+header h1 {
+  font-size: 24px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* Search Bar */
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search-bar input {
+  padding: 10px 15px;
+  border-radius: 25px;
+  border: none;
+  outline: none;
+  width: 240px;
+  font-size: 15px;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  background-color: white;
+  color: #16222e;
+  border: none;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.search-bar button:hover {
+  background-color: #d8ecff;
+  transform: scale(1.05);
+}
+
+/* Fetch Options */
+.fetch-options {
+  display: flex;
+  gap: 10px;
+}
+
+.method-btn {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 25px;
+  background-color: #ffffff33;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.method-btn:hover {
+  background-color: #ffffff77;
+  transform: scale(1.05);
+}
+
+.method-btn.active {
+  background-color: white;
+  color: #16222e;
+}
+
+/* Masonry Layout */
+main {
+  padding: 30px;
+  display: flex;
+  justify-content: center;
+}
+
+#imageContainer {
+  column-count: 4;
+  column-gap: 15px;
+  max-width: 1200px;
+  width: 100%;
+}
+
+#imageContainer img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#imageContainer img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Responsive Masonry */
+@media (max-width: 1000px) {
+  #imageContainer {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 700px) {
+  #imageContainer {
+    column-count: 2;
+  }
+
+  .search-bar input {
+    width: 180px;
+  }
+}
+
+@media (max-width: 500px) {
+  #imageContainer {
+    column-count: 1;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .fetch-options {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .search-bar {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
